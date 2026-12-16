@@ -13,6 +13,21 @@ here, with full paid files delivered via Gumroad.
 
 ![Open Source](https://img.shields.io/badge/Open%20Source-MIT-d4af6a) ![Projects](https://img.shields.io/badge/Projects-32-111827) ![Premium](https://img.shields.io/badge/Premium-3%20Products-7c3aed) ![Design](https://img.shields.io/badge/Design-Dark%20Luxury-7c3aed)
 
+
+## Hire me / Services
+
+I am available for freelance projects:
+
+- **Website design** - modern websites and landing pages
+- **Video editing** - clean, engaging edits
+- **Motion graphics Shorts** - animated vertical Shorts
+- **Thumbnail design** - bold, clickable YouTube thumbnails
+
+**DM me on LinkedIn to hire me:** https://www.linkedin.com/in/samir-hail-8257ab448/
+
+Premium packs previews are below - preview live before you buy.
+
+
 </div>
 
 ---
@@ -101,3 +116,4 @@ links are coming soon — star a product repository to be first to know.
 previewed here with full files delivered via Gumroad (link coming soon).
 
 If a project helps you, a star means a lot. Thank you for visiting.
+## 
