@@ -117,3 +117,18 @@ previewed here with full files delivered via Gumroad (link coming soon).
 
 If a project helps you, a star means a lot. Thank you for visiting.
 ## 
+
+---
+
+## Premium packs for sale - $29 each
+
+Dark luxury sales pages with live previews, guarantee and FAQ. Gumroad checkout coming soon - DM me on LinkedIn to buy now: https://www.linkedin.com/in/samir-hail-8257ab448/
+
+| Pack | Price | Live preview | Repository |
+| --- | --- | --- | --- |
+| **Website Templates Pack** | $29 | [Live preview](https://samirhail917-collab.github.io/sell-website-templates-pack/) | [Repository](https://github.com/samirhail917-collab/sell-website-templates-pack) |
+| **Video Editing Pack** | $29 | [Live preview](https://samirhail917-collab.github.io/sell-video-editing-pack/) | [Repository](https://github.com/samirhail917-collab/sell-video-editing-pack) |
+| **UI Kit Pack** | $29 | [Live preview](https://samirhail917-collab.github.io/sell-ui-kit-pack/) | [Repository](https://github.com/samirhail917-collab/sell-ui-kit-pack) |
+| **All-in-One Creator Bundle** | $29 | [Live preview](https://samirhail917-collab.github.io/sell-all-in-one-creator-bundle/) | [Repository](https://github.com/samirhail917-collab/sell-all-in-one-creator-bundle) |
+
+**Best value:** the All-in-One Creator Bundle includes all three packs for $29. Gumroad coming soon - [DM me on LinkedIn to buy now](https://www.linkedin.com/in/samir-hail-8257ab448/).
