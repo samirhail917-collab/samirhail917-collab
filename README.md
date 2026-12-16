@@ -4,11 +4,11 @@
 
 ### Web Designer · Video Editor
 
-**Open-source website designs, tools and games — dark luxury, 3D, smooth animation, polished UI.**
+**Open-source website designs, tools, games and video helpers — dark luxury, 3D, smooth animation, polished UI.**
 
 Welcome to my open-source corner of GitHub. I design websites that people remember: cinematic, animated and alive. Every project below is free to open in your browser, and free to use in your own work with credit.
 
-![Open Source](https://img.shields.io/badge/Open%20Source-MIT-d4af6a) ![Projects](https://img.shields.io/badge/Projects-18%20live-111827) ![Design](https://img.shields.io/badge/Design-Dark%20Luxury-7c3aed)
+![Open Source](https://img.shields.io/badge/Open%20Source-MIT-d4af6a) ![Projects](https://img.shields.io/badge/Projects-25%20live-111827) ![Design](https://img.shields.io/badge/Design-Dark%20Luxury-7c3aed)
 
 </div>
 
@@ -17,8 +17,8 @@ Welcome to my open-source corner of GitHub. I design websites that people rememb
 ## What I do
 
 - **Web design** — dark luxury layouts, 3D tilt and carousel effects, scroll reveal, gradient art, responsive pages that feel premium on every screen.
-- **Video editing** — cinematic cuts, pacing and polish for content that holds attention.
-- **Open source** — templates, effects, tools and a game, all shared under the MIT Licence.
+- **Video editing** — cinematic cuts, pacing and polish, plus free tools for captions, thumbnails and scripts.
+- **Open source** — templates, components, effects, tools and games, all shared under the MIT Licence.
 
 > Everything here is **open source under the MIT Licence** — free to use, learn from and build on, with credit.
 
@@ -34,6 +34,13 @@ Welcome to my open-source corner of GitHub. I design websites that people rememb
 | Ecommerce Store Template | Storefront, category filter, live search, working cart | [Live site](https://samirhail917-collab.github.io/ecommerce-store-template/) | [Repository](https://github.com/samirhail917-collab/ecommerce-store-template) |
 | Landing Page Templates | SaaS, mobile app and agency landing demos in one page | [Live site](https://samirhail917-collab.github.io/landing-page-templates/) | [Repository](https://github.com/samirhail917-collab/landing-page-templates) |
 
+## Design kits
+
+| Project | What it is | Live | Code |
+| --- | --- | --- | --- |
+| Website Components Kit | Navbars, heroes, cards, pricing, FAQ, footers with copy-code buttons | [Live site](https://samirhail917-collab.github.io/website-components-kit/) | [Repository](https://github.com/samirhail917-collab/website-components-kit) |
+| App UI Kit | Home, profile, settings, music player and chat in phone frames | [Live site](https://samirhail917-collab.github.io/app-ui-kit/) | [Repository](https://github.com/samirhail917-collab/app-ui-kit) |
+
 ## Animation and effects
 
 | Project | What it is | Live | Code |
@@ -42,6 +49,14 @@ Welcome to my open-source corner of GitHub. I design websites that people rememb
 | 3D Website Effects | Mouse-move 3D tilt cards, rotating carousel ring, parallax hero | [Live site](https://samirhail917-collab.github.io/3d-website-effects/) | [Repository](https://github.com/samirhail917-collab/3d-website-effects) |
 | Scroll Animations | Scroll reveal, progress bar, shrinking header, animated counters | [Live site](https://samirhail917-collab.github.io/scroll-animations/) | [Repository](https://github.com/samirhail917-collab/scroll-animations) |
 | Website UI Effects | Gold-dust particles, gradient text, hover-lift cards, marquee, countdown | [Live site](https://samirhail917-collab.github.io/website-ui-effects/) | [Repository](https://github.com/samirhail917-collab/website-ui-effects) |
+
+## Video editor helpers
+
+| Project | What it is | Live | Code |
+| --- | --- | --- | --- |
+| Caption Generator | Script to timed captions, word-by-word preview, .srt download | [Live site](https://samirhail917-collab.github.io/caption-generator/) | [Repository](https://github.com/samirhail917-collab/caption-generator) |
+| Thumbnail Maker | Canvas thumbnail studio, gradients, shapes, PNG 1280×720 | [Live site](https://samirhail917-collab.github.io/thumbnail-maker/) | [Repository](https://github.com/samirhail917-collab/thumbnail-maker) |
+| Video Script Planner | Hook, intro, scenes, outro, speaking time, autosave, export | [Live site](https://samirhail917-collab.github.io/video-script-planner/) | [Repository](https://github.com/samirhail917-collab/video-script-planner) |
 
 ## Useful tools
 
@@ -56,11 +71,13 @@ Welcome to my open-source corner of GitHub. I design websites that people rememb
 | Expense Tracker | Income and expenses, categories, live balance totals | [Live site](https://samirhail917-collab.github.io/expense-tracker/) | [Repository](https://github.com/samirhail917-collab/expense-tracker) |
 | Unit Converter | Length, weight and temperature, live conversion with swap | [Live site](https://samirhail917-collab.github.io/unit-converter/) | [Repository](https://github.com/samirhail917-collab/unit-converter) |
 
-## Game
+## Games
 
 | Project | What it is | Live | Code |
 | --- | --- | --- | --- |
-| Street Chase Game | Playable browser car chase: drive, nitro with SHIFT, handbrake with SPACE, dodge traffic, chase the score | [Play now](https://samirhail917-collab.github.io/street-chase-game/) | [Repository](https://github.com/samirhail917-collab/street-chase-game) |
+| Street Chase Game | Playable car chase: nitro with SHIFT, handbrake with SPACE, dodge traffic | [Play now](https://samirhail917-collab.github.io/street-chase-game/) | [Repository](https://github.com/samirhail917-collab/street-chase-game) |
+| Snake Game Deluxe | Glowing arena, levels, golden apples, speed control, mobile pad | [Play now](https://samirhail917-collab.github.io/snake-game-deluxe/) | [Repository](https://github.com/samirhail917-collab/snake-game-deluxe) |
+| Memory Card Game | 3D flip cards, timer, moves, three difficulties, best time | [Play now](https://samirhail917-collab.github.io/memory-card-game/) | [Repository](https://github.com/samirhail917-collab/memory-card-game) |
 
 ---
 
