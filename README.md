@@ -4,11 +4,11 @@
 
 ### Web Designer · Video Editor
 
-**Open-source website designs, tools, games and video helpers — dark luxury, 3D, smooth animation, polished UI.**
+**Open-source website designs, tools, games, video helpers and computer tools — dark luxury, 3D, smooth animation, polished UI.**
 
 Welcome to my open-source corner of GitHub. I design websites that people remember: cinematic, animated and alive. Every project below is free to open in your browser, and free to use in your own work with credit.
 
-![Open Source](https://img.shields.io/badge/Open%20Source-MIT-d4af6a) ![Projects](https://img.shields.io/badge/Projects-25%20live-111827) ![Design](https://img.shields.io/badge/Design-Dark%20Luxury-7c3aed)
+![Open Source](https://img.shields.io/badge/Open%20Source-MIT-d4af6a) ![Projects](https://img.shields.io/badge/Projects-29-111827) ![Design](https://img.shields.io/badge/Design-Dark%20Luxury-7c3aed)
 
 </div>
 
@@ -17,8 +17,8 @@ Welcome to my open-source corner of GitHub. I design websites that people rememb
 ## What I do
 
 - **Web design** — dark luxury layouts, 3D tilt and carousel effects, scroll reveal, gradient art, responsive pages that feel premium on every screen.
-- **Video editing** — cinematic cuts, pacing and polish, plus free tools for captions, thumbnails and scripts.
-- **Open source** — templates, components, effects, tools and games, all shared under the MIT Licence.
+- **Video editing** — cinematic cuts, pacing and polish, plus free tools and skills for captions, thumbnails and scripts.
+- **Open source** — templates, components, effects, tools, games and computer helpers, all shared under the MIT Licence.
 
 > Everything here is **open source under the MIT Licence** — free to use, learn from and build on, with credit.
 
@@ -50,13 +50,22 @@ Welcome to my open-source corner of GitHub. I design websites that people rememb
 | Scroll Animations | Scroll reveal, progress bar, shrinking header, animated counters | [Live site](https://samirhail917-collab.github.io/scroll-animations/) | [Repository](https://github.com/samirhail917-collab/scroll-animations) |
 | Website UI Effects | Gold-dust particles, gradient text, hover-lift cards, marquee, countdown | [Live site](https://samirhail917-collab.github.io/website-ui-effects/) | [Repository](https://github.com/samirhail917-collab/website-ui-effects) |
 
-## Video editor helpers
+## Video editing
 
 | Project | What it is | Live | Code |
 | --- | --- | --- | --- |
+| Video Editing Skills | Skills for AI agents and editors: tested libraries, hooks, captions, sound, thumbnails | — | [Repository](https://github.com/samirhail917-collab/video-editing-skills) |
 | Caption Generator | Script to timed captions, word-by-word preview, .srt download | [Live site](https://samirhail917-collab.github.io/caption-generator/) | [Repository](https://github.com/samirhail917-collab/caption-generator) |
 | Thumbnail Maker | Canvas thumbnail studio, gradients, shapes, PNG 1280×720 | [Live site](https://samirhail917-collab.github.io/thumbnail-maker/) | [Repository](https://github.com/samirhail917-collab/thumbnail-maker) |
 | Video Script Planner | Hook, intro, scenes, outro, speaking time, autosave, export | [Live site](https://samirhail917-collab.github.io/video-script-planner/) | [Repository](https://github.com/samirhail917-collab/video-script-planner) |
+
+## Make your computer easier
+
+| Project | What it is | Live | Code |
+| --- | --- | --- | --- |
+| Computer Shortcuts Guide | Searchable Windows, browser, YouTube and VS Code shortcuts, favourites | [Live site](https://samirhail917-collab.github.io/computer-shortcuts-guide/) | [Repository](https://github.com/samirhail917-collab/computer-shortcuts-guide) |
+| File Organizer Planner | Plan folders for videos, downloads and projects; download a create-folders script | [Live site](https://samirhail917-collab.github.io/file-organizer-planner/) | [Repository](https://github.com/samirhail917-collab/file-organizer-planner) |
+| Focus Desktop Tools | Clock, focus timer, notes, calculator and stopwatch in one dashboard | [Live site](https://samirhail917-collab.github.io/focus-desktop-tools/) | [Repository](https://github.com/samirhail917-collab/focus-desktop-tools) |
 
 ## Useful tools
 
