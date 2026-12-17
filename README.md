@@ -25,7 +25,7 @@ Premium packs for sale — ready-made packs to preview live before you buy:
 
 **DM me on LinkedIn to buy a premium pack:** https://www.linkedin.com/in/samir-hail-8257ab448/
 
-Premium packs previews are below - preview live before you buy.  ### New premium packs for sale — $19 / $29  | Pack for sale | Price | Live preview | Repository | | --- | --- | --- | --- | | Thumbnail Templates Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-thumbnail-templates-pack/) | [Repo](https://github.com/samirhail917-collab/sell-thumbnail-templates-pack) | | Caption Presets Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-caption-presets-pack/) | [Repo](https://github.com/samirhail917-collab/sell-caption-presets-pack) | | Landing Page Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-landing-page-pack/) | [Repo](https://github.com/samirhail917-collab/sell-landing-page-pack) | | Creator Hooks Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-creator-hooks-pack/) | [Repo](https://github.com/samirhail917-collab/sell-creator-hooks-pack) |  Buy any pack by DM on LinkedIn: https://www.linkedin.com/in/samir-hail-8257ab448/ — Gumroad checkout coming soon, 14-day money-back guarantee.
+Premium packs previews are below - preview live before you buy. 
 
 
 </div>
@@ -111,8 +111,8 @@ links are coming soon — star a product repository to be first to know.
 
 ---
 
-**32 projects** in total: 29 free open-source projects under the MIT licence
-(free to use with credit) and 3 premium products under a paid licence,
+**36 projects** in total: 29 free open-source projects under the MIT licence
+(free to use with credit) and 7 premium packs for sale under a paid licence,
 previewed here with full files delivered via Gumroad (link coming soon).
 
 If a project helps you, a star means a lot. Thank you for visiting.
@@ -132,3 +132,14 @@ Dark luxury sales pages with live previews, guarantee and FAQ. Gumroad checkout 
 | **All-in-One Creator Bundle** | $29 | [Live preview](https://samirhail917-collab.github.io/sell-all-in-one-creator-bundle/) | [Repository](https://github.com/samirhail917-collab/sell-all-in-one-creator-bundle) |
 
 **Best value:** the All-in-One Creator Bundle includes all three packs for $29. Gumroad coming soon - [DM me on LinkedIn to buy now](https://www.linkedin.com/in/samir-hail-8257ab448/).
+
+## New premium packs for sale — $19 / $29
+
+| Pack for sale | Price | Live preview | Repository |
+| --- | --- | --- | --- |
+| Thumbnail Templates Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-thumbnail-templates-pack/) | [Repo](https://github.com/samirhail917-collab/sell-thumbnail-templates-pack) |
+| Caption Presets Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-caption-presets-pack/) | [Repo](https://github.com/samirhail917-collab/sell-caption-presets-pack) |
+| Landing Page Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-landing-page-pack/) | [Repo](https://github.com/samirhail917-collab/sell-landing-page-pack) |
+| Creator Hooks Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-creator-hooks-pack/) | [Repo](https://github.com/samirhail917-collab/sell-creator-hooks-pack) |
+
+Buy any pack by DM on LinkedIn: https://www.linkedin.com/in/samir-hail-8257ab448/ — Gumroad checkout coming soon, 14-day money-back guarantee.
