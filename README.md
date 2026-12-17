@@ -14,16 +14,16 @@ here, with full paid files delivered via Gumroad.
 ![Open Source](https://img.shields.io/badge/Open%20Source-MIT-d4af6a) ![Projects](https://img.shields.io/badge/Projects-32-111827) ![Premium](https://img.shields.io/badge/Premium-3%20Products-7c3aed) ![Design](https://img.shields.io/badge/Design-Dark%20Luxury-7c3aed)
 
 
-## Hire me / Services
+## Sell / Premium packs for sale
 
-I am available for freelance projects:
+Premium packs for sale — ready-made packs to preview live before you buy:
 
-- **Website design** - modern websites and landing pages
-- **Video editing** - clean, engaging edits
-- **Motion graphics Shorts** - animated vertical Shorts
-- **Thumbnail design** - bold, clickable YouTube thumbnails
+- **Website templates pack for sale** - modern websites and landing pages
+- **Video editing pack for sale** - clean, engaging edit presets and helpers
+- **Motion graphics Shorts pack for sale** - animated vertical Shorts templates
+- **Thumbnail templates pack for sale** - bold, clickable YouTube thumbnails
 
-**DM me on LinkedIn to hire me:** https://www.linkedin.com/in/samir-hail-8257ab448/
+**DM me on LinkedIn to buy a premium pack:** https://www.linkedin.com/in/samir-hail-8257ab448/
 
 Premium packs previews are below - preview live before you buy.
 
