@@ -2,7 +2,7 @@
 
 # Samir Hail
 
-### Web Designer · Video Editor
+### Web Designer & Video Editor | Premium website templates, video editing packs & UI kits | Open-source projects, live previews
 
 **Website designs, tools, games and video helpers — dark luxury, 3D, smooth animation, polished UI.**
 
@@ -11,7 +11,7 @@ cinematic, animated and alive. My open-source projects are free to open in
 your browser and free to use with credit; my premium products are previewed
 here, with full paid files delivered via Gumroad.
 
-![Open Source](https://img.shields.io/badge/Open%20Source-MIT-d4af6a) ![Projects](https://img.shields.io/badge/Projects-32-111827) ![Premium](https://img.shields.io/badge/Premium-3%20Products-7c3aed) ![Design](https://img.shields.io/badge/Design-Dark%20Luxury-7c3aed)
+![Open Source](https://img.shields.io/badge/Open%20Source-MIT-d4af6a) ![Projects](https://img.shields.io/badge/Projects-36-111827) ![Premium](https://img.shields.io/badge/Premium-7%20Products-7c3aed) ![Design](https://img.shields.io/badge/Design-Dark%20Luxury-7c3aed)
 
 
 ## Sell / Premium packs for sale
@@ -25,7 +25,7 @@ Premium packs for sale — ready-made packs to preview live before you buy:
 
 **DM me on LinkedIn to buy a premium pack:** https://www.linkedin.com/in/samir-hail-8257ab448/
 
-Premium packs previews are below - preview live before you buy.
+Premium packs previews are below - preview live before you buy.  ### New premium packs for sale — $19 / $29  | Pack for sale | Price | Live preview | Repository | | --- | --- | --- | --- | | Thumbnail Templates Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-thumbnail-templates-pack/) | [Repo](https://github.com/samirhail917-collab/sell-thumbnail-templates-pack) | | Caption Presets Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-caption-presets-pack/) | [Repo](https://github.com/samirhail917-collab/sell-caption-presets-pack) | | Landing Page Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-landing-page-pack/) | [Repo](https://github.com/samirhail917-collab/sell-landing-page-pack) | | Creator Hooks Pack | $19 / $29 | [Live preview](https://samirhail917-collab.github.io/sell-creator-hooks-pack/) | [Repo](https://github.com/samirhail917-collab/sell-creator-hooks-pack) |  Buy any pack by DM on LinkedIn: https://www.linkedin.com/in/samir-hail-8257ab448/ — Gumroad checkout coming soon, 14-day money-back guarantee.
 
 
 </div>
