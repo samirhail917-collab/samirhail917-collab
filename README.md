@@ -20,11 +20,12 @@ I build small, helpful web apps and Chrome extensions that make learning easier.
 
 ## Featured learning projects
 
-- [Study Timer](https://github.com/samirhail917-collab/study-timer-app) — focus sessions with breaks
 - [Flashcard Study App](https://github.com/samirhail917-collab/flashcard-study-app) — revise with your own cards
-- [Maths Quiz Game](https://github.com/samirhail917-collab/math-quiz-game) — practise arithmetic against the clock
-- [Typing Speed Test](https://github.com/samirhail917-collab/typing-speed-test-app) — measure words per minute
-- [Unit Converter](https://github.com/samirhail917-collab/unit-converter-tool) — length, weight, temperature and more
+- [Chemistry Periodic Table](https://github.com/samirhail917-collab/chemistry-periodic-table) — explore the elements
+- [English Vocabulary App](https://github.com/samirhail917-collab/english-vocabulary-app) — learn words with examples
+- [Geography Map Quiz](https://github.com/samirhail917-collab/geography-map-quiz) — test your capitals
+- [Maths Practice App](https://github.com/samirhail917-collab/math-practice-app) — practise arithmetic
+- [Science Quiz App](https://github.com/samirhail917-collab/science-quiz-app) — questions for curious minds
 
 ## Tech
 
